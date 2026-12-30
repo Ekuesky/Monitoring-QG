@@ -154,7 +154,7 @@ services:
   # Accès : http://localhost:3002
   # ---------------------------------------------------------------------------
   uptime_kuma:
-    image: louislam/uptime-kuma:1.23.13@sha256:96510915e6be539b76bcba2e6873591c67aca8a6075ff09f5b4723ae47f333fc
+    image: louislam/uptime-kuma:2.5.14@sha256:fd09f16a2ba7e7f46e41938c3bdd3c9be29838b5123f9c5699658316d6a96e8a
     container_name: monitoring_uptime_kuma
     restart: unless-stopped
     volumes:
